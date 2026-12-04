@@ -28,6 +28,16 @@ const roleSchema = {
   },
 };
 
+const votesExcludedSchema = {
+  params: idParamsSchema,
+  body: {
+    type: 'object',
+    required: ['excluded'],
+    additionalProperties: false,
+    properties: { excluded: { type: 'boolean' } },
+  },
+};
+
 // An admin acting on their own account could lock everyone out of the admin panel.
 function assertNotSelf(request: FastifyRequest, userId: number, message: string) {
   if (getCurrentUser(request).id === userId) throw new ApiError(400, message);
@@ -41,7 +51,7 @@ export async function usersAdminRoutes(app: FastifyInstance) {
       const pattern = toContainsPattern(request.query.search);
       const users = await app.sql`
         select
-          u.id, u.name, u.email, u.role, u.created_at,
+          u.id, u.name, u.email, u.role, u.created_at, u.votes_excluded,
           (select count(*) from votes v where v.user_id = u.id)::int as votes,
           (select count(*) from applications a where a.user_id = u.id)::int as applications
         from users u
@@ -61,6 +71,21 @@ export async function usersAdminRoutes(app: FastifyInstance) {
         update users set role = ${request.body.role}
         where id = ${request.params.id}
         returning id, name, email, role
+      `;
+      if (!user) throw new ApiError(404, 'Пользователь не найден');
+      return { user };
+    },
+  );
+
+  // Ticks a user's votes off (or back on): they stay stored but stop counting anywhere.
+  app.put<{ Params: IdParams; Body: { excluded: boolean } }>(
+    '/users/:id/votes-excluded',
+    { schema: votesExcludedSchema },
+    async (request) => {
+      const [user] = await app.sql`
+        update users set votes_excluded = ${request.body.excluded}
+        where id = ${request.params.id}
+        returning id, name, votes_excluded
       `;
       if (!user) throw new ApiError(404, 'Пользователь не найден');
       return { user };

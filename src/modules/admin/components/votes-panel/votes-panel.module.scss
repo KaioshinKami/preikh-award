@@ -54,3 +54,15 @@
   display: flex;
   gap: 8px;
 }
+
+// Votes of a ticked-off user: still listed, but they don't count.
+.row[data-excluded='true'] > td:not(:last-child) {
+  opacity: 0.55;
+}
+
+.excludedTag {
+  margin-top: 2px;
+  color: #fca5a5;
+  font-size: 11px;
+  font-weight: 700;
+}

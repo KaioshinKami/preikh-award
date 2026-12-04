@@ -54,7 +54,7 @@ export async function votesAdminRoutes(app: FastifyInstance) {
     const votes = await app.sql`
       select
         v.id, v.created_at,
-        v.user_id, u.name as user_name, u.email as user_email,
+        v.user_id, u.name as user_name, u.email as user_email, u.votes_excluded as excluded,
         v.nomination_id, n.title as nomination_title,
         v.nominee_id, e.name as nominee_name
       ${filter}

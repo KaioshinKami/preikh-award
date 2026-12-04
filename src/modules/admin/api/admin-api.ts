@@ -90,6 +90,10 @@ export async function updateUserRole(id: number, role: UserRole): Promise<void> 
   await apiRequest(`/admin/users/${id}/role`, { method: 'PUT', body: { role } });
 }
 
+export async function setUserVotesExcluded(id: number, excluded: boolean): Promise<void> {
+  await apiRequest(`/admin/users/${id}/votes-excluded`, { method: 'PUT', body: { excluded } });
+}
+
 export async function deleteUser(id: number): Promise<void> {
   await apiRequest(`/admin/users/${id}`, { method: 'DELETE' });
 }

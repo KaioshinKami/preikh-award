@@ -47,7 +47,11 @@ export function listNominations(sql: Sql): Promise<NominationRow[]> {
               limit 1
             )),
             'translations', e.translations,
-            'votes', (select count(*) from votes v where v.nominee_id = e.id)
+            'votes', (
+              select count(*) from votes v
+              join users voter on voter.id = v.user_id
+              where v.nominee_id = e.id and not voter.votes_excluded
+            )
           )
           order by e.id
         ) filter (where e.id is not null),

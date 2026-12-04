@@ -133,13 +133,14 @@ export function VotesPanel({ userId, onClearUser }: VotesPanelProps) {
               </thead>
               <tbody>
                 {votesPage.votes.map((vote) => (
-                  <tr key={vote.id}>
+                  <tr key={vote.id} className={styles.row} data-excluded={vote.excluded}>
                     <td className={tableStyles.nowrap}>
                       {dateFormat.format(new Date(vote.createdAt))}
                     </td>
                     <td>
                       <div className={tableStyles.primary}>{vote.userName}</div>
                       <div className={tableStyles.secondary}>{vote.userEmail}</div>
+                      {vote.excluded && <div className={styles.excludedTag}>не учитывается</div>}
                     </td>
                     <td className={styles.nomination}>{vote.nominationTitle}</td>
                     <td className={tableStyles.primary}>{vote.nomineeName}</td>

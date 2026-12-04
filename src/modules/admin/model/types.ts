@@ -65,8 +65,11 @@ export type AdminUser = {
   email: string;
   role: UserRole;
   createdAt: string;
+  // Votes cast, counted or not.
   votes: number;
   applications: number;
+  // Ticked off by an admin: their votes stay stored but count nowhere.
+  votesExcluded: boolean;
 };
 
 export type AdminVote = {
@@ -79,6 +82,8 @@ export type AdminVote = {
   nominationTitle: string;
   nomineeId: number;
   nomineeName: string;
+  // The voter's votes are ticked off and don't count.
+  excluded: boolean;
 };
 
 export type VotesFilter = {

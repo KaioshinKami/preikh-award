@@ -3,7 +3,7 @@ import { useAuth } from '@/modules/auth';
 import { Button, TextField } from '@/shared/components';
 import { useAsyncData } from '@/shared/hooks/use-async-data';
 import { useDebouncedValue } from '@/shared/hooks/use-debounced-value';
-import { deleteUser, fetchUsers, updateUserRole } from '../../api/admin-api';
+import { deleteUser, fetchUsers, setUserVotesExcluded, updateUserRole } from '../../api/admin-api';
 import { useAdminAction } from '../../model/use-admin-action';
 import type { AdminUser } from '../../model/types';
 import { AdminPanel } from '../admin-panel/admin-panel';
@@ -47,7 +47,18 @@ export function UsersPanel({ onShowVotes }: UsersPanelProps) {
     void run(() => deleteUser(user.id));
   };
 
-  const counter = users && <span className={styles.counter}>Найдено: {users.length}</span>;
+  // No confirmation: a tick is undone just as easily.
+  const handleVotesExcluded = (user: AdminUser, excluded: boolean) => {
+    void run(() => setUserVotesExcluded(user.id, excluded));
+  };
+
+  const excludedCount = users?.filter((user) => user.votesExcluded).length ?? 0;
+  const counter = users && (
+    <span className={styles.counter}>
+      Найдено: {users.length}
+      {excludedCount > 0 && ` · голоса не учитываются: ${excludedCount}`}
+    </span>
+  );
 
   return (
     <AdminPanel title='Все пользователи' actions={counter} error={loadError ?? actionError}>
@@ -73,6 +84,12 @@ export function UsersPanel({ onShowVotes }: UsersPanelProps) {
           <table className={tableStyles.table}>
             <thead>
               <tr>
+                <th
+                  className={styles.checkColumn}
+                  title='Голоса этих людей не попадут в результаты'
+                >
+                  Не учитывать
+                </th>
                 <th>Пользователь</th>
                 <th>Роль</th>
                 <th className={tableStyles.numeric}>Голосов</th>
@@ -87,7 +104,17 @@ export function UsersPanel({ onShowVotes }: UsersPanelProps) {
               {users.map((user) => {
                 const isSelf = user.id === currentUser?.id;
                 return (
-                  <tr key={user.id}>
+                  <tr key={user.id} className={styles.row} data-excluded={user.votesExcluded}>
+                    <td className={styles.checkColumn}>
+                      <input
+                        type='checkbox'
+                        className={styles.check}
+                        checked={user.votesExcluded}
+                        disabled={isRunning}
+                        aria-label={`Не учитывать голоса ${user.name}`}
+                        onChange={(event) => handleVotesExcluded(user, event.target.checked)}
+                      />
+                    </td>
                     <td>
                       <div className={tableStyles.primary}>
                         {user.name}
@@ -100,7 +127,12 @@ export function UsersPanel({ onShowVotes }: UsersPanelProps) {
                         {user.role === 'admin' ? 'Админ' : 'Участник'}
                       </span>
                     </td>
-                    <td className={tableStyles.numeric}>{user.votes}</td>
+                    <td className={tableStyles.numeric}>
+                      {user.votes}
+                      {user.votesExcluded && user.votes > 0 && (
+                        <div className={styles.excludedTag}>не учитываются</div>
+                      )}
+                    </td>
                     <td className={tableStyles.numeric}>{user.applications}</td>
                     <td className={tableStyles.nowrap}>
                       {dateFormat.format(new Date(user.createdAt))}
