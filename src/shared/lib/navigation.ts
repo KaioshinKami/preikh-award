@@ -37,6 +37,9 @@ function readHistoryState(): HistoryState {
   return (window.history.state as HistoryState | null) ?? {};
 }
 
+// The snowball game's own page.
+export const GAME_PATH = '/game';
+
 export function isAdminPath(pathname: string): boolean {
   return /^\/admin(\/|$)/.test(pathname);
 }

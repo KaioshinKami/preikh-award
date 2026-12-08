@@ -1,0 +1,95 @@
+@use '@/shared/sass/mixins' as *;
+
+.board {
+  @include frost-card;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 22px 18px;
+
+  @include from($breakpoint-sm) {
+    padding: 26px 24px;
+  }
+}
+
+.title {
+  @include display-text;
+  font-size: 20px;
+}
+
+.note {
+  color: var(--color-text-muted);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 32px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  background: rgb(5 9 20 / 35%);
+
+  &[data-me='true'] {
+    box-shadow: inset 0 0 0 1px var(--color-ice);
+  }
+}
+
+// Gold, silver and bronze for the top three.
+.place {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: rgb(125 211 252 / 12%);
+  color: var(--color-frost);
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 800;
+
+  .row[data-place='1'] & {
+    background: linear-gradient(135deg, #fde68a, #d97706);
+    color: #1c0a00;
+  }
+
+  .row[data-place='2'] & {
+    background: linear-gradient(135deg, #f8fafc, #94a3b8);
+    color: #0f172a;
+  }
+
+  .row[data-place='3'] & {
+    background: linear-gradient(135deg, #fed7aa, #b45309);
+    color: #1c0a00;
+  }
+}
+
+.name {
+  overflow: hidden;
+  font-weight: 700;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.you {
+  color: var(--color-text-muted);
+  font-weight: 500;
+}
+
+.best {
+  color: var(--color-ice);
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.mine {
+  color: var(--color-text-muted);
+  font-size: 14px;
+}

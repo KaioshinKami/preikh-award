@@ -16,6 +16,7 @@ export type ErrorCode =
   | 'already_nominee'
   | 'variant_not_found'
   | 'own_variant'
+  | 'round_not_accepted'
   | 'validation_failed'
   | 'too_many_requests'
   | 'internal_error';

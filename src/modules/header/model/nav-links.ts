@@ -1,4 +1,5 @@
 import { defineMessages, useMessages } from '@/shared/i18n';
+import { GAME_PATH } from '@/shared/lib/navigation';
 
 export type NavLink = {
   href: string;
@@ -9,13 +10,14 @@ export type NavLink = {
 const NAV_TARGETS = ['about', 'nominations', 'stages', 'tickets', 'faq'] as const;
 type NavTarget = (typeof NAV_TARGETS)[number];
 
-const NAV_MESSAGES = defineMessages<Record<NavTarget, string>>({
+const NAV_MESSAGES = defineMessages<Record<NavTarget | 'game', string>>({
   ru: {
     about: 'О премии',
     nominations: 'Номинации',
     stages: 'Этапы',
     tickets: 'Билеты',
     faq: 'FAQ',
+    game: 'Игра',
   },
   kk: {
     about: 'Сыйлық туралы',
@@ -23,6 +25,7 @@ const NAV_MESSAGES = defineMessages<Record<NavTarget, string>>({
     stages: 'Кезеңдер',
     tickets: 'Билеттер',
     faq: 'FAQ',
+    game: 'Ойын',
   },
   en: {
     about: 'About',
@@ -30,10 +33,15 @@ const NAV_MESSAGES = defineMessages<Record<NavTarget, string>>({
     stages: 'Stages',
     tickets: 'Tickets',
     faq: 'FAQ',
+    game: 'Game',
   },
 });
 
 export function useNavLinks(): NavLink[] {
   const labels = useMessages(NAV_MESSAGES);
-  return NAV_TARGETS.map((target) => ({ href: `/#${target}`, label: labels[target] }));
+  return [
+    ...NAV_TARGETS.map((target) => ({ href: `/#${target}`, label: labels[target] })),
+    // The snowball game has its own page.
+    { href: GAME_PATH, label: labels.game },
+  ];
 }
