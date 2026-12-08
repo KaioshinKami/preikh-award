@@ -40,6 +40,59 @@
   font-weight: 700;
 }
 
+// "Winter sale": the new price, the old one crossed out, and the discount.
+.sale {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px 5px 10px;
+  border: 1px solid rgb(125 211 252 / 45%);
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, rgb(125 211 252 / 22%), rgb(167 139 250 / 22%));
+  color: var(--color-frost);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 0 24px -6px rgb(125 211 252 / 60%);
+}
+
+.saleIcon {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: var(--color-ice);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.prices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 12px;
+}
+
+.oldPrice {
+  color: var(--color-text-muted);
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 500;
+  text-decoration-color: #f87171;
+  text-decoration-thickness: 2px;
+}
+
+.discount {
+  align-self: center;
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: rgb(248 113 113 / 16%);
+  color: #fca5a5;
+  font-size: 13px;
+  font-weight: 800;
+}
+
 .perks {
   display: flex;
   flex-direction: column;

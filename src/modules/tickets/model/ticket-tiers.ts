@@ -4,6 +4,8 @@ export type TicketTier = {
   id: string;
   name: string;
   priceKzt: number;
+  // The price before a sale, shown crossed out next to the sale price.
+  oldPriceKzt?: number;
   perks: string[];
   isFeatured?: boolean;
 };
@@ -16,6 +18,9 @@ type TicketsTexts = {
   calendarNote: string;
   calendarButton: string;
   featuredBadge: string;
+  saleBadge: string;
+  // Read out instead of the crossed-out price.
+  salePriceLabel: (price: string, oldPrice: string) => string;
   tiers: TicketTier[];
 };
 
@@ -27,11 +32,14 @@ export const TICKETS_MESSAGES = defineMessages<TicketsTexts>({
     calendarNote: 'Добавьте церемонию в календарь, чтобы не пропустить.',
     calendarButton: 'Добавить в календарь',
     featuredBadge: 'Выбор зрителей',
+    saleBadge: 'Зимняя распродажа',
+    salePriceLabel: (price, oldPrice) => `Цена со скидкой ${price} вместо ${oldPrice}`,
     tiers: [
       {
         id: 'guest',
         name: 'Гость церемонии',
-        priceKzt: 5000,
+        priceKzt: 3000,
+        oldPriceKzt: 5000,
         perks: ['Вход на церемонию', 'Вручение всех наград вживую', 'Вся компания в одном месте'],
       },
     ],
@@ -43,11 +51,14 @@ export const TICKETS_MESSAGES = defineMessages<TicketsTexts>({
     calendarNote: 'Өткізіп алмау үшін салтанатты күнтізбеге қосыңыз.',
     calendarButton: 'Күнтізбеге қосу',
     featuredBadge: 'Көрермендер таңдауы',
+    saleBadge: 'Қысқы жеңілдік',
+    salePriceLabel: (price, oldPrice) => `Жеңілдікпен ${price}, бұрын ${oldPrice}`,
     tiers: [
       {
         id: 'guest',
         name: 'Салтанат қонағы',
-        priceKzt: 5000,
+        priceKzt: 3000,
+        oldPriceKzt: 5000,
         perks: ['Салтанатқа кіру', 'Барлық марапатты тікелей табыстау', 'Бүкіл топ бір жерде'],
       },
     ],
@@ -59,11 +70,14 @@ export const TICKETS_MESSAGES = defineMessages<TicketsTexts>({
     calendarNote: "Add the ceremony to your calendar so you don't miss it.",
     calendarButton: 'Add to calendar',
     featuredBadge: 'Audience pick',
+    saleBadge: 'Winter sale',
+    salePriceLabel: (price, oldPrice) => `Sale price ${price}, was ${oldPrice}`,
     tiers: [
       {
         id: 'guest',
         name: 'Ceremony guest',
-        priceKzt: 5000,
+        priceKzt: 3000,
+        oldPriceKzt: 5000,
         perks: [
           'Entry to the ceremony',
           'Every award handed out live',

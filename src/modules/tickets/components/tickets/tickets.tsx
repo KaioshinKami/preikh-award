@@ -23,7 +23,12 @@ export function Tickets() {
           {t.tiers.map((tier, index) => (
             <li key={tier.id}>
               <Reveal delay={index * TIER_STAGGER_MS} className={styles.tier}>
-                <TicketCard tier={tier} featuredBadge={t.featuredBadge} />
+                <TicketCard
+                  tier={tier}
+                  featuredBadge={t.featuredBadge}
+                  saleBadge={t.saleBadge}
+                  salePriceLabel={t.salePriceLabel}
+                />
               </Reveal>
             </li>
           ))}
