@@ -1,545 +1,213 @@
 [
   {
-    "title": "Preikh King",
+    "title": "Цитата года",
     "category": "Главные номинации",
-    "description": "Главный король компании. Человек, который обладает особой харизмой, влиянием и узнаваемостью в Preikh.",
-    "emblem": "01-preikh-king.webp",
+    "description": "Фраза, которую произнёс кто-то из компании и которая стала легендарной.",
+    "emblem": "26-tsitata-goda.webp",
     "translations": {
       "kk": {
+        "title": "Жыл дәйексөзі",
         "category": "Басты номинациялар",
-        "description": "Топтың басты королі. Preikh ішінде ерекше харизмасы, ықпалы мен танымалдығы бар адам."
+        "description": "Топтағы біреу айтқан және аңызға айналған сөз."
       },
       "en": {
+        "title": "Quote of the year",
         "category": "Main nominations",
-        "description": "The crew's number one king. The person with special charisma, influence and fame inside Preikh."
+        "description": "A line someone from the crew said that became legendary."
+      }
+    },
+    "nominees": []
+  },
+  {
+    "title": "Событие года",
+    "category": "Главные номинации",
+    "description": "Самая запоминающаяся история, произошедшая с участниками Preikh в 2023–2026 годах.",
+    "emblem": "25-sobytie-goda.webp",
+    "translations": {
+      "kk": {
+        "title": "Жыл оқиғасы",
+        "category": "Басты номинациялар",
+        "description": "2023–2026 жылдары Preikh қатысушыларымен болған ең есте қаларлық оқиға."
+      },
+      "en": {
+        "title": "Event of the year",
+        "category": "Main nominations",
+        "description": "The most memorable story that happened to the Preikh crew in 2023–2026."
       }
     },
     "nominees": [
       {
-        "name": "Алиби",
+        "name": "Волейбол",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Alibi"
+            "name": "Volleyball"
           }
         }
       },
       {
-        "name": "Елдос",
+        "name": "Поход в горы",
         "tagline": "",
         "translations": {
+          "kk": {
+            "name": "Тауға жорық"
+          },
           "en": {
-            "name": "Yeldos"
+            "name": "Mountain hike"
           }
         }
       },
+      {
+        "name": "Попайс",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Popeyes"
+          }
+        }
+      },
+      {
+        "name": "Глория Джинс",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Gloria Jeans"
+          }
+        }
+      },
+      {
+        "name": "ДР Жаната",
+        "tagline": "",
+        "translations": {
+          "kk": {
+            "name": "Жанаттың туған күні"
+          },
+          "en": {
+            "name": "Zhanat's birthday"
+          }
+        }
+      },
+      {
+        "name": "5 на 5 компы",
+        "tagline": "",
+        "translations": {
+          "kk": {
+            "name": "Компьютер клубта 5-ке 5"
+          },
+          "en": {
+            "name": "5v5 at the PC club"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Спор года",
+    "category": "Главные номинации",
+    "description": "Тема, о которой спорили дольше всего и так и не пришли к согласию. Месси или Роналду, кто прав, чья очередь платить.",
+    "emblem": "24-spor-goda.webp",
+    "translations": {
+      "kk": {
+        "title": "Жыл дауы",
+        "category": "Басты номинациялар",
+        "description": "Ең ұзақ дауласып, ақыры келісімге келмеген тақырып. Месси ме, Роналду ма, кім дұрыс, кезек кімнің төлеуінде."
+      },
+      "en": {
+        "title": "Argument of the year",
+        "category": "Main nominations",
+        "description": "The topic argued about the longest without ever reaching a deal. Messi or Ronaldo, who's right, whose turn it is to pay."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Месси фанатики",
+        "tagline": "",
+        "translations": {
+          "kk": {
+            "name": "Месси фанаттары"
+          },
+          "en": {
+            "name": "Messi fanatics"
+          }
+        }
+      },
+      {
+        "name": "Ландо и Макс",
+        "tagline": "",
+        "translations": {
+          "kk": {
+            "name": "Ландо мен Макс"
+          },
+          "en": {
+            "name": "Lando & Max"
+          }
+        }
+      },
+      {
+        "name": "Ф1",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "F1"
+          }
+        }
+      },
+      {
+        "name": "Ферран Торрес",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Ferran Torres"
+          }
+        }
+      },
+      {
+        "name": "Ямальдрочеры",
+        "tagline": "",
+        "translations": {
+          "kk": {
+            "name": "Ямал фанаттары"
+          },
+          "en": {
+            "name": "Yamal simps"
+          }
+        }
+      },
+      {
+        "name": "Аниме",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Anime"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Фейл года",
+    "category": "Главные номинации",
+    "description": "Самый эпичный провал 2026 года. Тогда было неловко всем, но вспоминаем до сих пор.",
+    "emblem": "23-feyl-goda.webp",
+    "translations": {
+      "kk": {
+        "title": "Жыл фейлі",
+        "category": "Басты номинациялар",
+        "description": "2026 жылдың ең эпикалық сәтсіздігі. Ол кезде бәріне ыңғайсыз болды, бірақ әлі күнге дейін еске аламыз."
+      },
+      "en": {
+        "title": "Fail of the year",
+        "category": "Main nominations",
+        "description": "The most epic flop of 2026. Everyone was embarrassed back then, but we still bring it up."
+      }
+    },
+    "nominees": [
       {
         "name": "Ертай",
         "tagline": "",
         "translations": {
           "en": {
             "name": "Yertai"
-          }
-        }
-      },
-      {
-        "name": "Елдар",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldar"
-          }
-        }
-      },
-      {
-        "name": "Фарух",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Farukh"
-          }
-        }
-      },
-      {
-        "name": "Диас",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Dias"
-          }
-        }
-      },
-      {
-        "name": "Алишер",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alisher"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "MVP of the year",
-    "category": "Главные номинации",
-    "description": "Самый ценный игрок 2026 года. За вклад в игры, активность и моменты, которые сделали год лучше.",
-    "emblem": "02-mvp-of-the-year.webp",
-    "translations": {
-      "kk": {
-        "title": "Жылдың MVP-і",
-        "category": "Басты номинациялар",
-        "description": "2026 жылдың ең құнды ойыншысы. Ойындарға қосқан үлесі, белсенділігі және жылды жақсартқан сәттері үшін."
-      },
-      "en": {
-        "category": "Main nominations",
-        "description": "The most valuable player of 2026. For their part in the games, the energy and the moments that made the year better."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Ертай",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yertai"
-          }
-        }
-      },
-      {
-        "name": "Ербо",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yerbo"
-          }
-        }
-      },
-      {
-        "name": "Алиби",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alibi"
-          }
-        }
-      },
-      {
-        "name": "Амир",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Amir"
-          }
-        }
-      },
-      {
-        "name": "Елдар",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldar"
-          }
-        }
-      },
-      {
-        "name": "Гани",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Gani"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Душа Preikh",
-    "category": "Главные номинации",
-    "description": "Человек, который объединяет компанию, поддерживает общение и помогает всем чувствовать себя частью группы.",
-    "emblem": "03-dusha-preikh.webp",
-    "translations": {
-      "kk": {
-        "title": "Preikh жаны",
-        "category": "Басты номинациялар",
-        "description": "Топты біріктіріп, араласуды қолдайтын және әркімге өзін топтың бір бөлігі ретінде сезінуге көмектесетін адам."
-      },
-      "en": {
-        "title": "Soul of Preikh",
-        "category": "Main nominations",
-        "description": "The person who brings the crew together, keeps everyone talking and makes everyone feel part of the group."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Гани",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Gani"
-          }
-        }
-      },
-      {
-        "name": "Амир",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Amir"
-          }
-        }
-      },
-      {
-        "name": "Алишер",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alisher"
-          }
-        }
-      },
-      {
-        "name": "Елдар",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldar"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Аура года",
-    "category": "Главные номинации",
-    "description": "Человек с самой сильной аурой. Вроде ничего не делает, но все всё равно смотрят на него. +1000 ауры без усилий.",
-    "emblem": "04-aura-goda.webp",
-    "translations": {
-      "kk": {
-        "title": "Жыл аурасы",
-        "category": "Басты номинациялар",
-        "description": "Ең күшті аурасы бар адам. Ештеңе істемейтін сияқты, бірақ бәрі бәрібір соған қарайды. Еш күшсіз +1000 аура."
-      },
-      "en": {
-        "title": "Aura of the year",
-        "category": "Main nominations",
-        "description": "The person with the strongest aura. Seems to do nothing, yet everyone still looks at them. +1000 aura, zero effort."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Абылай",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Abylai"
-          }
-        }
-      },
-      {
-        "name": "Ербо",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yerbo"
-          }
-        }
-      },
-      {
-        "name": "Айдар",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Aidar"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Движ-мейкер года",
-    "category": "Главные номинации",
-    "description": "Тот, без кого ничего бы не случилось. Собирает всех, придумывает планы и, что самое редкое, реально доводит их до конца.",
-    "emblem": "05-dvizh-maker-goda.webp",
-    "translations": {
-      "kk": {
-        "title": "Жылдың думан жасаушысы",
-        "category": "Басты номинациялар",
-        "description": "Онсыз ештеңе болмас еді. Барлығын жинайды, жоспар құрады және, ең сирегі, оларды шынымен соңына дейін жеткізеді."
-      },
-      "en": {
-        "title": "Party starter of the year",
-        "category": "Main nominations",
-        "description": "Without them nothing would happen. Gets everyone together, makes plans and, rarest of all, actually sees them through."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Алиби",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alibi"
-          }
-        }
-      },
-      {
-        "name": "Диас",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Dias"
-          }
-        }
-      },
-      {
-        "name": "Альфия",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alfiya"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Опора Preikh",
-    "category": "Главные номинации",
-    "description": "Тот, кто всегда выручит. Подвезёт, одолжит, выслушает в 2 ночи и не задаст лишних вопросов.",
-    "emblem": "06-opora-preikh.webp",
-    "translations": {
-      "kk": {
-        "title": "Preikh тірегі",
-        "category": "Басты номинациялар",
-        "description": "Әрқашан көмектесетін адам. Жеткізіп салады, қарызға береді, түнгі сағат 2-де тыңдайды және артық сұрақ қоймайды."
-      },
-      "en": {
-        "title": "Rock of Preikh",
-        "category": "Main nominations",
-        "description": "The one who always has your back. Gives you a ride, lends you money, listens at 2 a.m. and asks no extra questions."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Ербо",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yerbo"
-          }
-        }
-      },
-      {
-        "name": "Алиби",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alibi"
-          }
-        }
-      },
-      {
-        "name": "Елдар",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldar"
-          }
-        }
-      },
-      {
-        "name": "Гани",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Gani"
-          }
-        }
-      },
-      {
-        "name": "Алишер",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alisher"
-          }
-        }
-      },
-      {
-        "name": "Елдос",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldos"
-          }
-        }
-      },
-      {
-        "name": "Альфия",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alfiya"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Мозг Preikh",
-    "category": "Главные номинации",
-    "description": "Главный стратег компании. К нему идут, когда нужен совет, решение проблемы или чтобы кто-то нормально всё объяснил.",
-    "emblem": "07-mozg-preikh.webp",
-    "translations": {
-      "kk": {
-        "title": "Preikh миы",
-        "category": "Басты номинациялар",
-        "description": "Топтың бас стратегі. Кеңес, мәселенің шешімі керек болғанда немесе бәрін түсінікті етіп айтып беретін адам керек болғанда соған барады."
-      },
-      "en": {
-        "title": "Brain of Preikh",
-        "category": "Main nominations",
-        "description": "The crew's chief strategist. The one you go to for advice, a fix to a problem, or someone to finally explain things properly."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Абди",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Abdi"
-          }
-        }
-      },
-      {
-        "name": "Алиби",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alibi"
-          }
-        }
-      },
-      {
-        "name": "Елдос",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldos"
-          }
-        }
-      },
-      {
-        "name": "Елдар",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldar"
-          }
-        }
-      },
-      {
-        "name": "Жанат",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Zhanat"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Green Flag года",
-    "category": "Главные номинации",
-    "description": "Самый адекватный человек в компании. Ни драмы, ни кринжа, только стабильность.",
-    "emblem": "08-green-flag-goda.webp",
-    "translations": {
-      "kk": {
-        "title": "Жылдың Green Flag-і",
-        "category": "Басты номинациялар",
-        "description": "Топтағы ең байыпты адам. Драма да, кринж де жоқ, тек тұрақтылық."
-      },
-      "en": {
-        "title": "Green flag of the year",
-        "category": "Main nominations",
-        "description": "The most level-headed person in the crew. No drama, no cringe, just stability."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Абылай",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Abylai"
-          }
-        }
-      },
-      {
-        "name": "Тимур",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Timur"
-          }
-        }
-      },
-      {
-        "name": "Ербо",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yerbo"
-          }
-        }
-      },
-      {
-        "name": "Диас",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Dias"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Мем года",
-    "category": "Главные номинации",
-    "description": "Самый узнаваемый мем или внутренний прикол, который определил 2026 год.",
-    "emblem": "20-mem-goda.webp",
-    "translations": {
-      "kk": {
-        "title": "Жыл мемі",
-        "category": "Басты номинациялар",
-        "description": "2026 жылды айқындаған ең танымал мем немесе іштегі әзіл."
-      },
-      "en": {
-        "title": "Meme of the year",
-        "category": "Main nominations",
-        "description": "The most recognisable meme or inside joke that defined 2026."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Ербо",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yerbo"
-          }
-        }
-      },
-      {
-        "name": "Гани",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Gani"
           }
         }
       },
@@ -553,329 +221,32 @@
         }
       },
       {
-        "name": "Алишер",
-        "tagline": "",
+        "name": "Алпар Султан",
+        "tagline": "Сессия",
         "translations": {
           "en": {
-            "name": "Alisher"
+            "name": "Alpar Sultan",
+            "tagline": "Exam session"
           }
         }
       }
     ]
   },
   {
-    "title": "Пропавший без вести",
+    "title": "Руинер года",
     "category": "Главные номинации",
-    "description": "Участник, который исчезает из чатов, а затем возвращается так, будто не пропускал последние три сезона сериала.",
-    "emblem": "10-propavshiy-bez-vesti.webp",
+    "description": "Тот, из-за кого проиграли катку, матч или спор. Сам он уверен, что виноваты тиммейты.",
+    "emblem": "22-ruiner-goda.webp",
     "translations": {
       "kk": {
-        "title": "Хабарсыз кеткен",
+        "title": "Жылдың руинері",
         "category": "Басты номинациялар",
-        "description": "Чаттардан жоғалып кетіп, кейін сериалдың соңғы үш маусымын жіберіп алмағандай болып қайта оралатын қатысушы."
+        "description": "Соның кесірінен катка, матч немесе дау жеңіліспен аяқталған адам. Өзі болса тиммейттер кінәлі деп сенеді."
       },
       "en": {
-        "title": "Missing in action",
+        "title": "Ruiner of the year",
         "category": "Main nominations",
-        "description": "The one who vanishes from the chats, then comes back as if they hadn't missed the last three seasons of the show."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Алишер",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alisher"
-          }
-        }
-      },
-      {
-        "name": "Жанат",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Zhanat"
-          }
-        }
-      },
-      {
-        "name": "Елдос",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldos"
-          }
-        }
-      },
-      {
-        "name": "Амир",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Amir"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Уже выхожу & Мастер отмазок",
-    "category": "Главные номинации",
-    "description": "Чемпион по опозданиям. «Буду через 5 минут» на его языке значит «я только проснулся». За самые креативные причины не прийти: сел телефон, внезапные дела, родственники приехали — у него на всё есть объяснение.",
-    "emblem": "11-uzhe-vyhozhu.webp",
-    "translations": {
-      "kk": {
-        "title": "Қазір шығамын & Сылтау шебері",
-        "category": "Басты номинациялар",
-        "description": "Кешігуден чемпион. Оның тілінде «5 минуттан кейін келемін» дегені «енді ғана ояндым» дегенді білдіреді. Келмеудің ең креативті себептері үшін: телефон өшіп қалды, кенет шаруа шықты, туыстар келді — оның бәріне түсіндірмесі бар."
-      },
-      "en": {
-        "title": "On my way & Master of excuses",
-        "category": "Main nominations",
-        "description": "The champion of being late. “Be there in 5 minutes” in their language means “I just woke up.” For the most creative reasons not to show up: dead phone, sudden plans, relatives in town — they have an explanation for everything."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Ертай",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yertai"
-          }
-        }
-      },
-      {
-        "name": "Нуржан",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Nurzhan"
-          }
-        }
-      },
-      {
-        "name": "Гани",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Gani"
-          }
-        }
-      },
-      {
-        "name": "Абди",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Abdi"
-          }
-        }
-      },
-      {
-        "name": "Алишер",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alisher"
-          }
-        }
-      },
-      {
-        "name": "Альфия",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alfiya"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Главный провокатор",
-    "category": "Главные номинации",
-    "description": "За способность начинать споры, разжигать дискуссии и превращать мирный вечер в настоящее шоу.",
-    "emblem": "12-glavnyy-provokator.webp",
-    "translations": {
-      "kk": {
-        "title": "Бас арандатушы",
-        "category": "Басты номинациялар",
-        "description": "Дау бастап, талқылауды қыздырып, бейбіт кешті нағыз шоуға айналдыра алатыны үшін."
-      },
-      "en": {
-        "title": "Chief provocateur",
-        "category": "Main nominations",
-        "description": "For starting arguments, fanning debates and turning a quiet evening into a real show."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Алиби",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alibi"
-          }
-        }
-      },
-      {
-        "name": "Елдос",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldos"
-          }
-        }
-      },
-      {
-        "name": "Абди",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Abdi"
-          }
-        }
-      },
-      {
-        "name": "Ербо",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yerbo"
-          }
-        }
-      },
-      {
-        "name": "Нигани",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Nigani"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Душнила года",
-    "category": "Главные номинации",
-    "description": "«Ну вообще-то, технически…» За умение поправить, уточнить и убить любую шутку фактами.",
-    "emblem": "13-dushnila-goda.webp",
-    "translations": {
-      "kk": {
-        "title": "Жылдың ақылгөйі",
-        "category": "Басты номинациялар",
-        "description": "«Негізі, техникалық тұрғыдан алғанда…» Кез келген әзілді түзетіп, нақтылап, фактілермен өлтіре алатыны үшін."
-      },
-      "en": {
-        "title": "Killjoy of the year",
-        "category": "Main nominations",
-        "description": "“Well, actually, technically…” For correcting, clarifying and killing any joke with facts."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Абди",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Abdi"
-          }
-        }
-      },
-      {
-        "name": "Елдос",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldos"
-          }
-        }
-      },
-      {
-        "name": "Алиби",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alibi"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "С понедельника начну",
-    "category": "Главные номинации",
-    "description": "Каждую неделю начинает новую жизнь: зал, учёба, режим сна. Каждую неделю она заканчивается к среде.",
-    "emblem": "14-s-ponedelnika-nachnu.webp",
-    "translations": {
-      "kk": {
-        "title": "Дүйсенбіден бастаймын",
-        "category": "Басты номинациялар",
-        "description": "Әр апта жаңа өмір бастайды: спортзал, оқу, ұйқы режимі. Әр апта ол сәрсенбіге қарай аяқталады."
-      },
-      "en": {
-        "title": "Starting Monday",
-        "category": "Main nominations",
-        "description": "Starts a new life every week: gym, studying, a sleep schedule. Every week it's over by Wednesday."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Ертай",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yertai"
-          }
-        }
-      },
-      {
-        "name": "Мусор",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Musor"
-          }
-        }
-      },
-      {
-        "name": "Абди",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Abdi"
-          }
-        }
-      },
-      {
-        "name": "Гани",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Gani"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Загрузка 3%",
-    "category": "Главные номинации",
-    "description": "Последний, кто узнаёт новости и понимает шутки. Смеётся над мемом, который скинули неделю назад.",
-    "emblem": "15-zagruzka-3.webp",
-    "translations": {
-      "kk": {
-        "title": "Жүктелу 3%",
-        "category": "Басты номинациялар",
-        "description": "Жаңалықты соңғы болып еститін, әзілді соңғы болып түсінетін адам. Бір апта бұрын жіберілген мемге күледі."
-      },
-      "en": {
-        "title": "Loading 3%",
-        "category": "Main nominations",
-        "description": "The last to hear the news and get the jokes. Laughs at a meme that was posted a week ago."
+        "description": "The reason the match, the game or the argument was lost. They're sure it was the teammates' fault."
       }
     },
     "nominees": [
@@ -889,184 +260,59 @@
         }
       },
       {
-        "name": "Жалгас",
+        "name": "Ертай",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Zhalgas"
+            "name": "Yertai"
           }
         }
       },
       {
-        "name": "Мусор",
+        "name": "Абди",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Musor"
+            "name": "Abdi"
+          }
+        }
+      },
+      {
+        "name": "Алишер",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alisher"
           }
         }
       }
     ]
   },
   {
-    "title": "Человек-момент",
+    "title": "Фанат года",
     "category": "Главные номинации",
-    "description": "За самые неожиданные поступки, реакции и ситуации, которые потом ещё долго вспоминали.",
-    "emblem": "16-chelovek-moment.webp",
+    "description": "Человек, который наиболее ярко представляет своё увлечение: футбол, Формулу-1, волейбол, киберспорт или что-то другое.",
+    "emblem": "21-fanat-goda.webp",
     "translations": {
       "kk": {
-        "title": "Сәт адамы",
+        "title": "Жыл жанкүйері",
         "category": "Басты номинациялар",
-        "description": "Ең күтпеген қылықтары, реакциялары және кейін ұзақ есте қалған жағдайлары үшін."
+        "description": "Өз хоббиін ең жарқын көрсететін адам: футбол, Формула-1, волейбол, киберспорт немесе басқа бірдеңе."
       },
       "en": {
-        "title": "Moment maker",
+        "title": "Fan of the year",
         "category": "Main nominations",
-        "description": "For the most unexpected moves, reactions and situations that people talked about for ages."
+        "description": "The person who shows off their passion the loudest: football, Formula 1, volleyball, esports or something else."
       }
     },
     "nominees": [
       {
-        "name": "Гани",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Gani"
-          }
-        }
-      },
-      {
-        "name": "Елдос",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldos"
-          }
-        }
-      },
-      {
-        "name": "Ербо",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yerbo"
-          }
-        }
-      },
-      {
-        "name": "Елдар",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yeldar"
-          }
-        }
-      },
-      {
-        "name": "Жанат",
-        "tagline": "Со своими кипишами",
-        "translations": {
-          "en": {
-            "name": "Zhanat",
-            "tagline": "With all the commotion"
-          },
-          "kk": {
-            "tagline": "Өзінің шу-шуымен"
-          }
-        }
-      },
-      {
-        "name": "Ертай",
-        "tagline": "Сломанное ебало Жаната · Увёл девку",
-        "translations": {
-          "en": {
-            "name": "Yertai",
-            "tagline": "Broke Zhanat's face · Stole a girl"
-          },
-          "kk": {
-            "tagline": "Жанаттың бетін сындырды · Қызды алып кетті"
-          }
-        }
-      },
-      {
-        "name": "Нуржан",
-        "tagline": "Сломанные зубы · Пропажа из-за девушки",
-        "translations": {
-          "en": {
-            "name": "Nurzhan",
-            "tagline": "Broken teeth · Vanished because of a girl"
-          },
-          "kk": {
-            "tagline": "Сынған тістер · Қыз үшін жоғалып кетті"
-          }
-        }
-      },
-      {
         "name": "Абди",
-        "tagline": "Перевёл мошенникам 20к · Задушил Алиби",
+        "tagline": "Формула-1",
         "translations": {
           "en": {
             "name": "Abdi",
-            "tagline": "Sent 20k to scammers · Put Alibi in a chokehold"
-          },
-          "kk": {
-            "tagline": "Алаяқтарға 20 мың аударды · Алибиді тұншықтырды"
-          }
-        }
-      }
-    ]
-  },
-  {
-    "title": "Хранитель компромата & Летописец Preikh",
-    "category": "Главные номинации",
-    "description": "У него есть скрин, фото или видео на каждого — с ним лучше не ссориться. Благодаря ему у компании вообще есть фотки и видео: без него половины воспоминаний просто не существовало бы.",
-    "emblem": "17-hranitel-komproata.webp",
-    "translations": {
-      "kk": {
-        "title": "Компромат сақтаушы & Preikh шежірешісі",
-        "category": "Басты номинациялар",
-        "description": "Оның әркім туралы скрині, фотосы не видеосы бар — онымен ұрыспаған жөн. Соның арқасында топтың фото мен видеолары бар: онсыз естеліктердің жартысы мүлдем болмас еді."
-      },
-      "en": {
-        "title": "Keeper of dirt & Chronicler of Preikh",
-        "category": "Main nominations",
-        "description": "Has a screenshot, photo or video on everyone — better not get on their bad side. Thanks to them the crew has photos and videos at all: without them, half the memories simply wouldn't exist."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Алишер",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Alisher"
-          }
-        }
-      },
-      {
-        "name": "Диас",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Dias"
-          }
-        }
-      },
-      {
-        "name": "Ербо",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Yerbo"
-          }
-        }
-      },
-      {
-        "name": "Жалгас",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Zhalgas"
+            "tagline": "Formula 1"
           }
         }
       },
@@ -1080,6 +326,84 @@
         }
       },
       {
+        "name": "Алишер",
+        "tagline": "Ливерпуль",
+        "translations": {
+          "en": {
+            "name": "Alisher",
+            "tagline": "Liverpool"
+          }
+        }
+      },
+      {
+        "name": "Фанаты Барселоны",
+        "tagline": "",
+        "translations": {
+          "kk": {
+            "name": "Барселона жанкүйерлері"
+          },
+          "en": {
+            "name": "Barcelona fans"
+          }
+        }
+      },
+      {
+        "name": "Елдар",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldar"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "NPC года",
+    "category": "Главные номинации",
+    "description": "Самый мемный и предсказуемый персонаж компании. За фирменные фразы, привычки и поведение.",
+    "emblem": "09-npc-goda.webp",
+    "translations": {
+      "kk": {
+        "title": "Жылдың NPC-і",
+        "category": "Басты номинациялар",
+        "description": "Топтағы ең мемге айналған әрі болжамды кейіпкер. Өзіне тән сөздері, әдеттері мен мінез-құлқы үшін."
+      },
+      "en": {
+        "title": "NPC of the year",
+        "category": "Main nominations",
+        "description": "The crew's most meme-worthy and predictable character. For the signature phrases, habits and behaviour."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Жалгас",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Zhalgas"
+          }
+        }
+      },
+      {
+        "name": "Мусор",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Musor"
+          }
+        }
+      },
+      {
+        "name": "Елдос",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldos"
+          }
+        }
+      },
+      {
         "name": "Нуржан",
         "tagline": "",
         "translations": {
@@ -1087,80 +411,13 @@
             "name": "Nurzhan"
           }
         }
-      }
-    ]
-  },
-  {
-    "title": "Сквад года",
-    "category": "Главные номинации",
-    "description": "Лучшая компания внутри Preikh — за совместные активности, игры, общие приколы и историю, которую они создали вместе.",
-    "emblem": "18-skvad-goda.webp",
-    "translations": {
-      "kk": {
-        "title": "Жылдың сквады",
-        "category": "Басты номинациялар",
-        "description": "Preikh ішіндегі ең үздік топ — бірге өткізген уақыты, ойындары, ортақ әзілдері мен бірге жасаған тарихы үшін."
-      },
-      "en": {
-        "title": "Squad of the year",
-        "category": "Main nominations",
-        "description": "The best crew within Preikh — for the things they did together, the games, the shared jokes and the story they built together."
-      }
-    },
-    "nominees": [
-      {
-        "name": "Scream",
-        "tagline": ""
       },
       {
-        "name": "Дом-быт",
-        "tagline": "Гани, Абди, Жалгас, Мерхат",
-        "translations": {
-          "en": {
-            "name": "Dom-Byt",
-            "tagline": "Gani, Abdi, Zhalgas, Merkhat"
-          }
-        }
-      },
-      {
-        "name": "Алиби компашка",
-        "tagline": "",
-        "translations": {
-          "kk": {
-            "name": "Алиби тобы"
-          },
-          "en": {
-            "name": "Alibi's crew"
-          }
-        }
-      },
-      {
-        "name": "Жетона нет",
-        "tagline": "",
-        "translations": {
-          "kk": {
-            "name": "Жетон жоқ"
-          },
-          "en": {
-            "name": "No token"
-          }
-        }
-      },
-      {
-        "name": "ДНД",
+        "name": "Жанат",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "DND"
-          }
-        }
-      },
-      {
-        "name": "Блютуз",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Bluetooth"
+            "name": "Zhanat"
           }
         }
       }
@@ -1310,23 +567,290 @@
     ]
   },
   {
-    "title": "NPC года",
+    "title": "Сквад года",
     "category": "Главные номинации",
-    "description": "Самый мемный и предсказуемый персонаж компании. За фирменные фразы, привычки и поведение.",
-    "emblem": "09-npc-goda.webp",
+    "description": "Лучшая компания внутри Preikh — за совместные активности, игры, общие приколы и историю, которую они создали вместе.",
+    "emblem": "18-skvad-goda.webp",
     "translations": {
       "kk": {
-        "title": "Жылдың NPC-і",
+        "title": "Жылдың сквады",
         "category": "Басты номинациялар",
-        "description": "Топтағы ең мемге айналған әрі болжамды кейіпкер. Өзіне тән сөздері, әдеттері мен мінез-құлқы үшін."
+        "description": "Preikh ішіндегі ең үздік топ — бірге өткізген уақыты, ойындары, ортақ әзілдері мен бірге жасаған тарихы үшін."
       },
       "en": {
-        "title": "NPC of the year",
+        "title": "Squad of the year",
         "category": "Main nominations",
-        "description": "The crew's most meme-worthy and predictable character. For the signature phrases, habits and behaviour."
+        "description": "The best crew within Preikh — for the things they did together, the games, the shared jokes and the story they built together."
       }
     },
     "nominees": [
+      {
+        "name": "Scream",
+        "tagline": ""
+      },
+      {
+        "name": "Дом-быт",
+        "tagline": "Гани, Абди, Жалгас, Мерхат",
+        "translations": {
+          "en": {
+            "name": "Dom-Byt",
+            "tagline": "Gani, Abdi, Zhalgas, Merkhat"
+          }
+        }
+      },
+      {
+        "name": "Алиби компашка",
+        "tagline": "",
+        "translations": {
+          "kk": {
+            "name": "Алиби тобы"
+          },
+          "en": {
+            "name": "Alibi's crew"
+          }
+        }
+      },
+      {
+        "name": "Жетона нет",
+        "tagline": "",
+        "translations": {
+          "kk": {
+            "name": "Жетон жоқ"
+          },
+          "en": {
+            "name": "No token"
+          }
+        }
+      },
+      {
+        "name": "ДНД",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "DND"
+          }
+        }
+      },
+      {
+        "name": "Блютуз",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Bluetooth"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Хранитель компромата & Летописец Preikh",
+    "category": "Главные номинации",
+    "description": "У него есть скрин, фото или видео на каждого — с ним лучше не ссориться. Благодаря ему у компании вообще есть фотки и видео: без него половины воспоминаний просто не существовало бы.",
+    "emblem": "17-hranitel-komproata.webp",
+    "translations": {
+      "kk": {
+        "title": "Компромат сақтаушы & Preikh шежірешісі",
+        "category": "Басты номинациялар",
+        "description": "Оның әркім туралы скрині, фотосы не видеосы бар — онымен ұрыспаған жөн. Соның арқасында топтың фото мен видеолары бар: онсыз естеліктердің жартысы мүлдем болмас еді."
+      },
+      "en": {
+        "title": "Keeper of dirt & Chronicler of Preikh",
+        "category": "Main nominations",
+        "description": "Has a screenshot, photo or video on everyone — better not get on their bad side. Thanks to them the crew has photos and videos at all: without them, half the memories simply wouldn't exist."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Алишер",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alisher"
+          }
+        }
+      },
+      {
+        "name": "Диас",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Dias"
+          }
+        }
+      },
+      {
+        "name": "Ербо",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yerbo"
+          }
+        }
+      },
+      {
+        "name": "Жалгас",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Zhalgas"
+          }
+        }
+      },
+      {
+        "name": "Алиби",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alibi"
+          }
+        }
+      },
+      {
+        "name": "Нуржан",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Nurzhan"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Человек-момент",
+    "category": "Главные номинации",
+    "description": "За самые неожиданные поступки, реакции и ситуации, которые потом ещё долго вспоминали.",
+    "emblem": "16-chelovek-moment.webp",
+    "translations": {
+      "kk": {
+        "title": "Сәт адамы",
+        "category": "Басты номинациялар",
+        "description": "Ең күтпеген қылықтары, реакциялары және кейін ұзақ есте қалған жағдайлары үшін."
+      },
+      "en": {
+        "title": "Moment maker",
+        "category": "Main nominations",
+        "description": "For the most unexpected moves, reactions and situations that people talked about for ages."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Гани",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Gani"
+          }
+        }
+      },
+      {
+        "name": "Елдос",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldos"
+          }
+        }
+      },
+      {
+        "name": "Ербо",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yerbo"
+          }
+        }
+      },
+      {
+        "name": "Елдар",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldar"
+          }
+        }
+      },
+      {
+        "name": "Жанат",
+        "tagline": "Со своими кипишами",
+        "translations": {
+          "en": {
+            "name": "Zhanat",
+            "tagline": "With all the commotion"
+          },
+          "kk": {
+            "tagline": "Өзінің шу-шуымен"
+          }
+        }
+      },
+      {
+        "name": "Ертай",
+        "tagline": "Сломанное ебало Жаната · Увёл девку",
+        "translations": {
+          "en": {
+            "name": "Yertai",
+            "tagline": "Broke Zhanat's face · Stole a girl"
+          },
+          "kk": {
+            "tagline": "Жанаттың бетін сындырды · Қызды алып кетті"
+          }
+        }
+      },
+      {
+        "name": "Нуржан",
+        "tagline": "Сломанные зубы · Пропажа из-за девушки",
+        "translations": {
+          "en": {
+            "name": "Nurzhan",
+            "tagline": "Broken teeth · Vanished because of a girl"
+          },
+          "kk": {
+            "tagline": "Сынған тістер · Қыз үшін жоғалып кетті"
+          }
+        }
+      },
+      {
+        "name": "Абди",
+        "tagline": "Перевёл мошенникам 20к · Задушил Алиби",
+        "translations": {
+          "en": {
+            "name": "Abdi",
+            "tagline": "Sent 20k to scammers · Put Alibi in a chokehold"
+          },
+          "kk": {
+            "tagline": "Алаяқтарға 20 мың аударды · Алибиді тұншықтырды"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Загрузка 3%",
+    "category": "Главные номинации",
+    "description": "Последний, кто узнаёт новости и понимает шутки. Смеётся над мемом, который скинули неделю назад.",
+    "emblem": "15-zagruzka-3.webp",
+    "translations": {
+      "kk": {
+        "title": "Жүктелу 3%",
+        "category": "Басты номинациялар",
+        "description": "Жаңалықты соңғы болып еститін, әзілді соңғы болып түсінетін адам. Бір апта бұрын жіберілген мемге күледі."
+      },
+      "en": {
+        "title": "Loading 3%",
+        "category": "Main nominations",
+        "description": "The last to hear the news and get the jokes. Laughs at a meme that was posted a week ago."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Нуржан",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Nurzhan"
+          }
+        }
+      },
       {
         "name": "Жалгас",
         "tagline": "",
@@ -1344,6 +868,91 @@
             "name": "Musor"
           }
         }
+      }
+    ]
+  },
+  {
+    "title": "С понедельника начну",
+    "category": "Главные номинации",
+    "description": "Каждую неделю начинает новую жизнь: зал, учёба, режим сна. Каждую неделю она заканчивается к среде.",
+    "emblem": "14-s-ponedelnika-nachnu.webp",
+    "translations": {
+      "kk": {
+        "title": "Дүйсенбіден бастаймын",
+        "category": "Басты номинациялар",
+        "description": "Әр апта жаңа өмір бастайды: спортзал, оқу, ұйқы режимі. Әр апта ол сәрсенбіге қарай аяқталады."
+      },
+      "en": {
+        "title": "Starting Monday",
+        "category": "Main nominations",
+        "description": "Starts a new life every week: gym, studying, a sleep schedule. Every week it's over by Wednesday."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Ертай",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yertai"
+          }
+        }
+      },
+      {
+        "name": "Мусор",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Musor"
+          }
+        }
+      },
+      {
+        "name": "Абди",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Abdi"
+          }
+        }
+      },
+      {
+        "name": "Гани",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Gani"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Душнила года",
+    "category": "Главные номинации",
+    "description": "«Ну вообще-то, технически…» За умение поправить, уточнить и убить любую шутку фактами.",
+    "emblem": "13-dushnila-goda.webp",
+    "translations": {
+      "kk": {
+        "title": "Жылдың ақылгөйі",
+        "category": "Басты номинациялар",
+        "description": "«Негізі, техникалық тұрғыдан алғанда…» Кез келген әзілді түзетіп, нақтылап, фактілермен өлтіре алатыны үшін."
+      },
+      "en": {
+        "title": "Killjoy of the year",
+        "category": "Main nominations",
+        "description": "“Well, actually, technically…” For correcting, clarifying and killing any joke with facts."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Абди",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Abdi"
+          }
+        }
       },
       {
         "name": "Елдос",
@@ -1355,53 +964,34 @@
         }
       },
       {
-        "name": "Нуржан",
+        "name": "Алиби",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Nurzhan"
-          }
-        }
-      },
-      {
-        "name": "Жанат",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Zhanat"
+            "name": "Alibi"
           }
         }
       }
     ]
   },
   {
-    "title": "Фанат года",
+    "title": "Главный провокатор",
     "category": "Главные номинации",
-    "description": "Человек, который наиболее ярко представляет своё увлечение: футбол, Формулу-1, волейбол, киберспорт или что-то другое.",
-    "emblem": "21-fanat-goda.webp",
+    "description": "За способность начинать споры, разжигать дискуссии и превращать мирный вечер в настоящее шоу.",
+    "emblem": "12-glavnyy-provokator.webp",
     "translations": {
       "kk": {
-        "title": "Жыл жанкүйері",
+        "title": "Бас арандатушы",
         "category": "Басты номинациялар",
-        "description": "Өз хоббиін ең жарқын көрсететін адам: футбол, Формула-1, волейбол, киберспорт немесе басқа бірдеңе."
+        "description": "Дау бастап, талқылауды қыздырып, бейбіт кешті нағыз шоуға айналдыра алатыны үшін."
       },
       "en": {
-        "title": "Fan of the year",
+        "title": "Chief provocateur",
         "category": "Main nominations",
-        "description": "The person who shows off their passion the loudest: football, Formula 1, volleyball, esports or something else."
+        "description": "For starting arguments, fanning debates and turning a quiet evening into a real show."
       }
     },
     "nominees": [
-      {
-        "name": "Абди",
-        "tagline": "Формула-1",
-        "translations": {
-          "en": {
-            "name": "Abdi",
-            "tagline": "Formula 1"
-          }
-        }
-      },
       {
         "name": "Алиби",
         "tagline": "",
@@ -1412,56 +1002,70 @@
         }
       },
       {
-        "name": "Алишер",
-        "tagline": "Ливерпуль",
+        "name": "Елдос",
+        "tagline": "",
         "translations": {
           "en": {
-            "name": "Alisher",
-            "tagline": "Liverpool"
+            "name": "Yeldos"
           }
         }
       },
       {
-        "name": "Фанаты Барселоны",
+        "name": "Абди",
         "tagline": "",
         "translations": {
-          "kk": {
-            "name": "Барселона жанкүйерлері"
-          },
           "en": {
-            "name": "Barcelona fans"
+            "name": "Abdi"
           }
         }
       },
       {
-        "name": "Елдар",
+        "name": "Ербо",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Yeldar"
+            "name": "Yerbo"
+          }
+        }
+      },
+      {
+        "name": "Нигани",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Nigani"
           }
         }
       }
     ]
   },
   {
-    "title": "Руинер года",
+    "title": "Уже выхожу & Мастер отмазок",
     "category": "Главные номинации",
-    "description": "Тот, из-за кого проиграли катку, матч или спор. Сам он уверен, что виноваты тиммейты.",
-    "emblem": "22-ruiner-goda.webp",
+    "description": "Чемпион по опозданиям. «Буду через 5 минут» на его языке значит «я только проснулся». За самые креативные причины не прийти: сел телефон, внезапные дела, родственники приехали — у него на всё есть объяснение.",
+    "emblem": "11-uzhe-vyhozhu.webp",
     "translations": {
       "kk": {
-        "title": "Жылдың руинері",
+        "title": "Қазір шығамын & Сылтау шебері",
         "category": "Басты номинациялар",
-        "description": "Соның кесірінен катка, матч немесе дау жеңіліспен аяқталған адам. Өзі болса тиммейттер кінәлі деп сенеді."
+        "description": "Кешігуден чемпион. Оның тілінде «5 минуттан кейін келемін» дегені «енді ғана ояндым» дегенді білдіреді. Келмеудің ең креативті себептері үшін: телефон өшіп қалды, кенет шаруа шықты, туыстар келді — оның бәріне түсіндірмесі бар."
       },
       "en": {
-        "title": "Ruiner of the year",
+        "title": "On my way & Master of excuses",
         "category": "Main nominations",
-        "description": "The reason the match, the game or the argument was lost. They're sure it was the teammates' fault."
+        "description": "The champion of being late. “Be there in 5 minutes” in their language means “I just woke up.” For the most creative reasons not to show up: dead phone, sudden plans, relatives in town — they have an explanation for everything."
       }
     },
     "nominees": [
+      {
+        "name": "Ертай",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yertai"
+          }
+        }
+      },
       {
         "name": "Нуржан",
         "tagline": "",
@@ -1472,11 +1076,11 @@
         }
       },
       {
-        "name": "Ертай",
+        "name": "Гани",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Yertai"
+            "name": "Gani"
           }
         }
       },
@@ -1497,33 +1101,42 @@
             "name": "Alisher"
           }
         }
+      },
+      {
+        "name": "Альфия",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alfiya"
+          }
+        }
       }
     ]
   },
   {
-    "title": "Фейл года",
+    "title": "Пропавший без вести",
     "category": "Главные номинации",
-    "description": "Самый эпичный провал 2026 года. Тогда было неловко всем, но вспоминаем до сих пор.",
-    "emblem": "23-feyl-goda.webp",
+    "description": "Участник, который исчезает из чатов, а затем возвращается так, будто не пропускал последние три сезона сериала.",
+    "emblem": "10-propavshiy-bez-vesti.webp",
     "translations": {
       "kk": {
-        "title": "Жыл фейлі",
+        "title": "Хабарсыз кеткен",
         "category": "Басты номинациялар",
-        "description": "2026 жылдың ең эпикалық сәтсіздігі. Ол кезде бәріне ыңғайсыз болды, бірақ әлі күнге дейін еске аламыз."
+        "description": "Чаттардан жоғалып кетіп, кейін сериалдың соңғы үш маусымын жіберіп алмағандай болып қайта оралатын қатысушы."
       },
       "en": {
-        "title": "Fail of the year",
+        "title": "Missing in action",
         "category": "Main nominations",
-        "description": "The most epic flop of 2026. Everyone was embarrassed back then, but we still bring it up."
+        "description": "The one who vanishes from the chats, then comes back as if they hadn't missed the last three seasons of the show."
       }
     },
     "nominees": [
       {
-        "name": "Ертай",
+        "name": "Алишер",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Yertai"
+            "name": "Alisher"
           }
         }
       },
@@ -1537,200 +1150,587 @@
         }
       },
       {
-        "name": "Алпар Султан",
-        "tagline": "Сессия",
+        "name": "Елдос",
+        "tagline": "",
         "translations": {
           "en": {
-            "name": "Alpar Sultan",
-            "tagline": "Exam session"
+            "name": "Yeldos"
+          }
+        }
+      },
+      {
+        "name": "Амир",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Amir"
           }
         }
       }
     ]
   },
   {
-    "title": "Спор года",
+    "title": "Мем года",
     "category": "Главные номинации",
-    "description": "Тема, о которой спорили дольше всего и так и не пришли к согласию. Месси или Роналду, кто прав, чья очередь платить.",
-    "emblem": "24-spor-goda.webp",
+    "description": "Самый узнаваемый мем или внутренний прикол, который определил 2026 год.",
+    "emblem": "20-mem-goda.webp",
     "translations": {
       "kk": {
-        "title": "Жыл дауы",
+        "title": "Жыл мемі",
         "category": "Басты номинациялар",
-        "description": "Ең ұзақ дауласып, ақыры келісімге келмеген тақырып. Месси ме, Роналду ма, кім дұрыс, кезек кімнің төлеуінде."
+        "description": "2026 жылды айқындаған ең танымал мем немесе іштегі әзіл."
       },
       "en": {
-        "title": "Argument of the year",
+        "title": "Meme of the year",
         "category": "Main nominations",
-        "description": "The topic argued about the longest without ever reaching a deal. Messi or Ronaldo, who's right, whose turn it is to pay."
+        "description": "The most recognisable meme or inside joke that defined 2026."
       }
     },
     "nominees": [
       {
-        "name": "Месси фанатики",
+        "name": "Ербо",
         "tagline": "",
         "translations": {
-          "kk": {
-            "name": "Месси фанаттары"
-          },
           "en": {
-            "name": "Messi fanatics"
+            "name": "Yerbo"
           }
         }
       },
       {
-        "name": "Ландо и Макс",
+        "name": "Гани",
         "tagline": "",
         "translations": {
-          "kk": {
-            "name": "Ландо мен Макс"
-          },
           "en": {
-            "name": "Lando & Max"
+            "name": "Gani"
           }
         }
       },
       {
-        "name": "Ф1",
+        "name": "Жанат",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "F1"
+            "name": "Zhanat"
           }
         }
       },
       {
-        "name": "Ферран Торрес",
+        "name": "Алишер",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Ferran Torres"
-          }
-        }
-      },
-      {
-        "name": "Ямальдрочеры",
-        "tagline": "",
-        "translations": {
-          "kk": {
-            "name": "Ямал фанаттары"
-          },
-          "en": {
-            "name": "Yamal simps"
-          }
-        }
-      },
-      {
-        "name": "Аниме",
-        "tagline": "",
-        "translations": {
-          "en": {
-            "name": "Anime"
+            "name": "Alisher"
           }
         }
       }
     ]
   },
   {
-    "title": "Событие года",
+    "title": "Green Flag года",
     "category": "Главные номинации",
-    "description": "Самая запоминающаяся история, произошедшая с участниками Preikh в 2023–2026 годах.",
-    "emblem": "25-sobytie-goda.webp",
+    "description": "Самый адекватный человек в компании. Ни драмы, ни кринжа, только стабильность.",
+    "emblem": "08-green-flag-goda.webp",
     "translations": {
       "kk": {
-        "title": "Жыл оқиғасы",
+        "title": "Жылдың Green Flag-і",
         "category": "Басты номинациялар",
-        "description": "2023–2026 жылдары Preikh қатысушыларымен болған ең есте қаларлық оқиға."
+        "description": "Топтағы ең байыпты адам. Драма да, кринж де жоқ, тек тұрақтылық."
       },
       "en": {
-        "title": "Event of the year",
+        "title": "Green flag of the year",
         "category": "Main nominations",
-        "description": "The most memorable story that happened to the Preikh crew in 2023–2026."
+        "description": "The most level-headed person in the crew. No drama, no cringe, just stability."
       }
     },
     "nominees": [
       {
-        "name": "Волейбол",
+        "name": "Абылай",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Volleyball"
+            "name": "Abylai"
           }
         }
       },
       {
-        "name": "Поход в горы",
+        "name": "Тимур",
         "tagline": "",
         "translations": {
-          "kk": {
-            "name": "Тауға жорық"
-          },
           "en": {
-            "name": "Mountain hike"
+            "name": "Timur"
           }
         }
       },
       {
-        "name": "Попайс",
+        "name": "Ербо",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Popeyes"
+            "name": "Yerbo"
           }
         }
       },
       {
-        "name": "Глория Джинс",
+        "name": "Диас",
         "tagline": "",
         "translations": {
           "en": {
-            "name": "Gloria Jeans"
-          }
-        }
-      },
-      {
-        "name": "ДР Жаната",
-        "tagline": "",
-        "translations": {
-          "kk": {
-            "name": "Жанаттың туған күні"
-          },
-          "en": {
-            "name": "Zhanat's birthday"
-          }
-        }
-      },
-      {
-        "name": "5 на 5 компы",
-        "tagline": "",
-        "translations": {
-          "kk": {
-            "name": "Компьютер клубта 5-ке 5"
-          },
-          "en": {
-            "name": "5v5 at the PC club"
+            "name": "Dias"
           }
         }
       }
     ]
   },
   {
-    "title": "Цитата года",
+    "title": "Мозг Preikh",
     "category": "Главные номинации",
-    "description": "Фраза, которую произнёс кто-то из компании и которая стала легендарной.",
-    "emblem": "26-tsitata-goda.webp",
+    "description": "Главный стратег компании. К нему идут, когда нужен совет, решение проблемы или чтобы кто-то нормально всё объяснил.",
+    "emblem": "07-mozg-preikh.webp",
     "translations": {
       "kk": {
-        "title": "Жыл дәйексөзі",
+        "title": "Preikh миы",
         "category": "Басты номинациялар",
-        "description": "Топтағы біреу айтқан және аңызға айналған сөз."
+        "description": "Топтың бас стратегі. Кеңес, мәселенің шешімі керек болғанда немесе бәрін түсінікті етіп айтып беретін адам керек болғанда соған барады."
       },
       "en": {
-        "title": "Quote of the year",
+        "title": "Brain of Preikh",
         "category": "Main nominations",
-        "description": "A line someone from the crew said that became legendary."
+        "description": "The crew's chief strategist. The one you go to for advice, a fix to a problem, or someone to finally explain things properly."
       }
     },
-    "nominees": []
+    "nominees": [
+      {
+        "name": "Абди",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Abdi"
+          }
+        }
+      },
+      {
+        "name": "Алиби",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alibi"
+          }
+        }
+      },
+      {
+        "name": "Елдос",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldos"
+          }
+        }
+      },
+      {
+        "name": "Елдар",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldar"
+          }
+        }
+      },
+      {
+        "name": "Жанат",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Zhanat"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Опора Preikh",
+    "category": "Главные номинации",
+    "description": "Тот, кто всегда выручит. Подвезёт, одолжит, выслушает в 2 ночи и не задаст лишних вопросов.",
+    "emblem": "06-opora-preikh.webp",
+    "translations": {
+      "kk": {
+        "title": "Preikh тірегі",
+        "category": "Басты номинациялар",
+        "description": "Әрқашан көмектесетін адам. Жеткізіп салады, қарызға береді, түнгі сағат 2-де тыңдайды және артық сұрақ қоймайды."
+      },
+      "en": {
+        "title": "Rock of Preikh",
+        "category": "Main nominations",
+        "description": "The one who always has your back. Gives you a ride, lends you money, listens at 2 a.m. and asks no extra questions."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Ербо",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yerbo"
+          }
+        }
+      },
+      {
+        "name": "Алиби",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alibi"
+          }
+        }
+      },
+      {
+        "name": "Елдар",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldar"
+          }
+        }
+      },
+      {
+        "name": "Гани",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Gani"
+          }
+        }
+      },
+      {
+        "name": "Алишер",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alisher"
+          }
+        }
+      },
+      {
+        "name": "Елдос",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldos"
+          }
+        }
+      },
+      {
+        "name": "Альфия",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alfiya"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Движ-мейкер года",
+    "category": "Главные номинации",
+    "description": "Тот, без кого ничего бы не случилось. Собирает всех, придумывает планы и, что самое редкое, реально доводит их до конца.",
+    "emblem": "05-dvizh-maker-goda.webp",
+    "translations": {
+      "kk": {
+        "title": "Жылдың думан жасаушысы",
+        "category": "Басты номинациялар",
+        "description": "Онсыз ештеңе болмас еді. Барлығын жинайды, жоспар құрады және, ең сирегі, оларды шынымен соңына дейін жеткізеді."
+      },
+      "en": {
+        "title": "Party starter of the year",
+        "category": "Main nominations",
+        "description": "Without them nothing would happen. Gets everyone together, makes plans and, rarest of all, actually sees them through."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Алиби",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alibi"
+          }
+        }
+      },
+      {
+        "name": "Диас",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Dias"
+          }
+        }
+      },
+      {
+        "name": "Альфия",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alfiya"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Аура года",
+    "category": "Главные номинации",
+    "description": "Человек с самой сильной аурой. Вроде ничего не делает, но все всё равно смотрят на него. +1000 ауры без усилий.",
+    "emblem": "04-aura-goda.webp",
+    "translations": {
+      "kk": {
+        "title": "Жыл аурасы",
+        "category": "Басты номинациялар",
+        "description": "Ең күшті аурасы бар адам. Ештеңе істемейтін сияқты, бірақ бәрі бәрібір соған қарайды. Еш күшсіз +1000 аура."
+      },
+      "en": {
+        "title": "Aura of the year",
+        "category": "Main nominations",
+        "description": "The person with the strongest aura. Seems to do nothing, yet everyone still looks at them. +1000 aura, zero effort."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Абылай",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Abylai"
+          }
+        }
+      },
+      {
+        "name": "Ербо",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yerbo"
+          }
+        }
+      },
+      {
+        "name": "Айдар",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Aidar"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Душа Preikh",
+    "category": "Главные номинации",
+    "description": "Человек, который объединяет компанию, поддерживает общение и помогает всем чувствовать себя частью группы.",
+    "emblem": "03-dusha-preikh.webp",
+    "translations": {
+      "kk": {
+        "title": "Preikh жаны",
+        "category": "Басты номинациялар",
+        "description": "Топты біріктіріп, араласуды қолдайтын және әркімге өзін топтың бір бөлігі ретінде сезінуге көмектесетін адам."
+      },
+      "en": {
+        "title": "Soul of Preikh",
+        "category": "Main nominations",
+        "description": "The person who brings the crew together, keeps everyone talking and makes everyone feel part of the group."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Гани",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Gani"
+          }
+        }
+      },
+      {
+        "name": "Амир",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Amir"
+          }
+        }
+      },
+      {
+        "name": "Алишер",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alisher"
+          }
+        }
+      },
+      {
+        "name": "Елдар",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldar"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "MVP of the year",
+    "category": "Главные номинации",
+    "description": "Самый ценный игрок 2026 года. За вклад в игры, активность и моменты, которые сделали год лучше.",
+    "emblem": "02-mvp-of-the-year.webp",
+    "translations": {
+      "kk": {
+        "title": "Жылдың MVP-і",
+        "category": "Басты номинациялар",
+        "description": "2026 жылдың ең құнды ойыншысы. Ойындарға қосқан үлесі, белсенділігі және жылды жақсартқан сәттері үшін."
+      },
+      "en": {
+        "category": "Main nominations",
+        "description": "The most valuable player of 2026. For their part in the games, the energy and the moments that made the year better."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Ертай",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yertai"
+          }
+        }
+      },
+      {
+        "name": "Ербо",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yerbo"
+          }
+        }
+      },
+      {
+        "name": "Алиби",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alibi"
+          }
+        }
+      },
+      {
+        "name": "Амир",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Amir"
+          }
+        }
+      },
+      {
+        "name": "Елдар",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldar"
+          }
+        }
+      },
+      {
+        "name": "Гани",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Gani"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "title": "Preikh King",
+    "category": "Главные номинации",
+    "description": "Главный король компании. Человек, который обладает особой харизмой, влиянием и узнаваемостью в Preikh.",
+    "emblem": "01-preikh-king.webp",
+    "translations": {
+      "kk": {
+        "category": "Басты номинациялар",
+        "description": "Топтың басты королі. Preikh ішінде ерекше харизмасы, ықпалы мен танымалдығы бар адам."
+      },
+      "en": {
+        "category": "Main nominations",
+        "description": "The crew's number one king. The person with special charisma, influence and fame inside Preikh."
+      }
+    },
+    "nominees": [
+      {
+        "name": "Алиби",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alibi"
+          }
+        }
+      },
+      {
+        "name": "Елдос",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldos"
+          }
+        }
+      },
+      {
+        "name": "Ертай",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yertai"
+          }
+        }
+      },
+      {
+        "name": "Елдар",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Yeldar"
+          }
+        }
+      },
+      {
+        "name": "Фарух",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Farukh"
+          }
+        }
+      },
+      {
+        "name": "Диас",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Dias"
+          }
+        }
+      },
+      {
+        "name": "Алишер",
+        "tagline": "",
+        "translations": {
+          "en": {
+            "name": "Alisher"
+          }
+        }
+      }
+    ]
   }
 ]

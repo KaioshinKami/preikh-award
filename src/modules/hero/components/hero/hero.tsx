@@ -33,7 +33,8 @@ export function Hero() {
 
         <Reveal delay={360} className={styles.meta}>
           <span>
-            <span className={styles.metaLabel}>{t.dateLabel}:</span> {event.dateLabel}
+            <span className={styles.metaLabel}>{t.dateLabel}:</span> {event.dateLabel},{' '}
+            {event.timeLabel}
           </span>
           <span className={styles.metaDot} aria-hidden='true' />
           <span>
