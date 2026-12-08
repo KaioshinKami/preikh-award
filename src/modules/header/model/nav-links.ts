@@ -17,7 +17,7 @@ const NAV_MESSAGES = defineMessages<Record<NavTarget | 'game', string>>({
     stages: 'Этапы',
     tickets: 'Билеты',
     faq: 'FAQ',
-    game: 'Игра',
+    game: 'Мини-игра',
   },
   kk: {
     about: 'Сыйлық туралы',
@@ -25,7 +25,7 @@ const NAV_MESSAGES = defineMessages<Record<NavTarget | 'game', string>>({
     stages: 'Кезеңдер',
     tickets: 'Билеттер',
     faq: 'FAQ',
-    game: 'Ойын',
+    game: 'Шағын ойын',
   },
   en: {
     about: 'About',
@@ -33,7 +33,7 @@ const NAV_MESSAGES = defineMessages<Record<NavTarget | 'game', string>>({
     stages: 'Stages',
     tickets: 'Tickets',
     faq: 'FAQ',
-    game: 'Game',
+    game: 'Mini-game',
   },
 });
 

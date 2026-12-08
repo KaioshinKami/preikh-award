@@ -6,6 +6,8 @@ type HeroTexts = {
   lead: string;
   vote: string;
   ticket: string;
+  // The snowball game, shown right on the first screen.
+  game: string;
   // Labels before the ceremony's date and place under the title.
   dateLabel: string;
   venueLabel: string;
@@ -27,6 +29,7 @@ export const HERO_MESSAGES = defineMessages<HeroTexts>({
     lead: 'Премия нашей компании за всё время. Вы выбираете героев, а мы вручаем им награды на церемонии.',
     vote: 'Голосовать',
     ticket: 'Билет на церемонию',
+    game: 'Мини-игра «Снежная битва»',
     dateLabel: 'Дата',
     venueLabel: 'Место проведения',
     tickerPhrases: (date) => [
@@ -49,6 +52,7 @@ export const HERO_MESSAGES = defineMessages<HeroTexts>({
     lead: 'Біздің топтың барлық уақыттағы сыйлығы. Кейіпкерлерді сіз таңдайсыз, ал біз оларды салтанатта марапаттаймыз.',
     vote: 'Дауыс беру',
     ticket: 'Салтанатқа билет',
+    game: 'Шағын ойын «Қар атысу»',
     dateLabel: 'Күні',
     venueLabel: 'Өтетін орны',
     tickerPhrases: (date) => [
@@ -71,6 +75,7 @@ export const HERO_MESSAGES = defineMessages<HeroTexts>({
     lead: "Our crew's all-time award. You pick the heroes, and we hand them their awards at the ceremony.",
     vote: 'Vote',
     ticket: 'Ceremony ticket',
+    game: 'Mini-game: Snowball Fight',
     dateLabel: 'Date',
     venueLabel: 'Venue',
     tickerPhrases: (date) => [

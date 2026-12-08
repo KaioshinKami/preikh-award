@@ -2,7 +2,7 @@ import type { MouseEvent } from 'react';
 import { AccountControls } from '@/modules/auth';
 import { ButtonLink, LanguageSwitcher, Logo } from '@/shared/components';
 import { useMessages } from '@/shared/i18n';
-import { handleLinkClick } from '@/shared/lib/navigation';
+import { GAME_PATH, handleLinkClick } from '@/shared/lib/navigation';
 import { HEADER_MESSAGES } from '../../model/header-messages';
 import { useNavLinks } from '../../model/nav-links';
 import { useIsScrolled } from './use-is-scrolled';
@@ -48,6 +48,10 @@ export function Header() {
           </ul>
           <LanguageSwitcher className={styles.languages} />
         </nav>
+
+        <a href={GAME_PATH} className={styles.game} onClick={handleLinkClick}>
+          {t.game}
+        </a>
 
         <ButtonLink href='/#nominations' className={styles.cta} onClick={handleLinkClick}>
           {t.vote}

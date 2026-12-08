@@ -118,6 +118,53 @@
   gap: 12px;
 }
 
+// The mini-game: on its own row under the main buttons, glowing gold so nobody misses it.
+.gameButton {
+  display: inline-flex;
+  flex-basis: 100%;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  max-width: 420px;
+  margin-inline: auto;
+  padding: 14px 24px;
+  border: 1.5px solid #fbbf24;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, rgb(251 191 36 / 18%), rgb(167 139 250 / 18%));
+  color: #fde68a;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  animation: game-glow 2.2s ease-in-out infinite;
+  transition: transform 0.2s ease;
+
+  &:hover {
+    transform: translateY(-2px) scale(1.02);
+  }
+
+  @include reduced-motion {
+    animation: none;
+  }
+}
+
+.gameIcon {
+  color: #fbbf24;
+}
+
+@keyframes game-glow {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 0 rgb(251 191 36 / 0%),
+      0 10px 30px -12px rgb(251 191 36 / 50%);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 6px rgb(251 191 36 / 12%),
+      0 10px 36px -8px rgb(251 191 36 / 80%);
+  }
+}
+
 .countdown {
   width: 100%;
   margin-top: 16px;

@@ -4,6 +4,8 @@ type GameTexts = {
   pageTitle: string;
   eyebrow: string;
   title: string;
+  // The big headline of the game page.
+  shout: string;
   lead: string;
   rules: { friend: string; gold: string; snowman: string; combo: string };
   start: string;
@@ -36,9 +38,10 @@ type GameTexts = {
 export const GAME_MESSAGES = defineMessages<GameTexts>({
   ru: {
     pageTitle: 'Снежная битва',
-    eyebrow: 'Мини-игра',
+    eyebrow: 'Мини-игра · Снежная битва',
     title: 'Снежная битва',
-    lead: 'Попади снежком в того, кто выглядывает из сугроба, пока он не спрятался. У тебя 30 секунд!',
+    shout: 'ДАВАЙ СПЕШИ ПИЗДИТЬ ЕРТАЯ',
+    lead: 'Попади снежком в Ертая, пока он не спрятался в сугроб. У тебя 30 секунд!',
     rules: {
       friend: '+1 за попадание',
       gold: 'Золотой: +5',
@@ -73,9 +76,10 @@ export const GAME_MESSAGES = defineMessages<GameTexts>({
   },
   kk: {
     pageTitle: 'Қар атысу',
-    eyebrow: 'Шағын ойын',
+    eyebrow: 'Шағын ойын · Қар атысу',
     title: 'Қар атысу',
-    lead: 'Қар үйіндісінен қараған адамға ол жасырынғанша қар лақтыр. Уақыт — 30 секунд!',
+    shout: 'ТЕЗ БОЛ, ЕРТАЙДЫ ҰР!',
+    lead: 'Ертай қар үйіндісіне жасырынғанша оған қар лақтыр. Уақыт — 30 секунд!',
     rules: {
       friend: 'Тигізсең +1',
       gold: 'Алтын: +5',
@@ -110,9 +114,10 @@ export const GAME_MESSAGES = defineMessages<GameTexts>({
   },
   en: {
     pageTitle: 'Snowball Fight',
-    eyebrow: 'Mini-game',
+    eyebrow: 'Mini-game · Snowball Fight',
     title: 'Snowball Fight',
-    lead: 'Hit whoever peeks out of the snowdrift before they hide again. You have 30 seconds!',
+    shout: 'HURRY UP AND SMACK ERTAI!',
+    lead: 'Hit Ertai with a snowball before he hides in the snowdrift. You have 30 seconds!',
     rules: {
       friend: '+1 per hit',
       gold: 'Golden: +5',

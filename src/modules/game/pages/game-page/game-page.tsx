@@ -103,7 +103,7 @@ export function GamePage() {
       <div className={styles.inner}>
         <header className={styles.header}>
           <p className={styles.eyebrow}>{t.eyebrow}</p>
-          <h1 className={styles.title}>{t.title}</h1>
+          <h1 className={styles.title}>{t.shout}</h1>
           <p className={styles.lead}>{t.lead}</p>
           <ul className={styles.rules}>
             <li>

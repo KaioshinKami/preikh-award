@@ -1,7 +1,7 @@
 import { EVENT_INFO, useEventTexts } from '@/modules/event';
 import { ButtonLink, Reveal, SnowflakeIcon } from '@/shared/components';
 import { useMessages } from '@/shared/i18n';
-import { handleLinkClick } from '@/shared/lib/navigation';
+import { GAME_PATH, handleLinkClick } from '@/shared/lib/navigation';
 import { HERO_MESSAGES } from '../../model/hero-messages';
 import { Countdown, SecretCountdown } from '../countdown/countdown';
 import { Snowdrift } from '../snowdrift/snowdrift';
@@ -49,6 +49,10 @@ export function Hero() {
           <ButtonLink href='/#tickets' variant='ghost' onClick={handleLinkClick}>
             {t.ticket}
           </ButtonLink>
+          <a href={GAME_PATH} className={styles.gameButton} onClick={handleLinkClick}>
+            <SnowflakeIcon className={styles.gameIcon} size={20} strokeWidth={2} />
+            {t.game}
+          </a>
         </Reveal>
 
         <Reveal delay={600} className={styles.countdown}>
